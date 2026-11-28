@@ -5,20 +5,20 @@
   "revogados": [],
   "url_compra": "https://app.mesapronta.net/comprar?p=restaurante",
   "exe": {
-    "versao": "3.17.5",
-    "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/456b3aae33b294da542428225ffc005b05516dd1/download/MesaPronta-3.17.5.exe.gz",
-    "sha256": "70d6313129899655721cf5d5da64cc89de94994da914559d88c482f2b0fc0497",
-    "tamanho": 96413184
+    "versao": "3.17.6",
+    "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/9d51c0940933d5824fdb2b85fa1a5101172207e7/download/MesaPronta-3.17.6.exe.gz",
+    "sha256": "0ede5d9a092c9cff484f30adcd5ac555a0ce31bafc1c162bbe2625a177f28c5b",
+    "tamanho": 96445440
   },
   "x86": {
     "versao_atual": "3.17.6",
     "download": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/main/download/MesaPronta-32bits.zip",
     "mensagem": "Versão 3.17.6 (Windows de 32 bits): impressão pelo navegador na largura do papel, correções do Compre Sem Fila e entregas da cozinha parceira no Delivery. Seus dados continuam.",
     "exe": {
-      "versao": "3.17.5",
-      "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/456b3aae33b294da542428225ffc005b05516dd1/download/MesaPronta-3.17.5-32bits.exe.gz",
-      "sha256": "86f01e59d8c08de35719670159c5016dc9f2c7b0110b43f0182e7cfb27be3fe8",
-      "tamanho": 79425536
+      "versao": "3.17.6",
+      "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/9d51c0940933d5824fdb2b85fa1a5101172207e7/download/MesaPronta-3.17.6-32bits.exe.gz",
+      "sha256": "cf0836e3b5a355a2af74f8238faaa444bc3810536952c824c5559f8963be4eb9",
+      "tamanho": 79457792
     }
   }
 }
