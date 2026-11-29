@@ -1,7 +1,7 @@
 {
-  "versao_atual": "3.17.6",
+  "versao_atual": "3.17.7",
   "download": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/main/download/MesaPronta.zip",
-  "mensagem": "Versão 3.17.6: impressão pelo navegador na largura do papel, correções do Compre Sem Fila e entregas da cozinha parceira no Delivery. Seus dados continuam.",
+  "mensagem": "Versão 3.17.7: pedidos do Compre Sem Fila aceitos no aplicativo sem internet entram no Delivery, e a impressão pelo navegador não perde via. Seus dados continuam.",
   "revogados": [],
   "url_compra": "https://app.mesapronta.net/comprar?p=restaurante",
   "exe": {
@@ -11,9 +11,9 @@
     "tamanho": 96445440
   },
   "x86": {
-    "versao_atual": "3.17.6",
+    "versao_atual": "3.17.7",
     "download": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/main/download/MesaPronta-32bits.zip",
-    "mensagem": "Versão 3.17.6 (Windows de 32 bits): impressão pelo navegador na largura do papel, correções do Compre Sem Fila e entregas da cozinha parceira no Delivery. Seus dados continuam.",
+    "mensagem": "Versão 3.17.7 (Windows de 32 bits): pedidos do Compre Sem Fila aceitos no aplicativo sem internet entram no Delivery, e a impressão pelo navegador não perde via. Seus dados continuam.",
     "exe": {
       "versao": "3.17.6",
       "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/9d51c0940933d5824fdb2b85fa1a5101172207e7/download/MesaPronta-3.17.6-32bits.exe.gz",
