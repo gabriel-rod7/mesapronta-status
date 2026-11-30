@@ -5,20 +5,20 @@
   "revogados": [],
   "url_compra": "https://app.mesapronta.net/comprar?p=restaurante",
   "exe": {
-    "versao": "3.17.8",
-    "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/7d0068f63ba8a60e5ef3eca8b8bd8c845bae3f08/download/MesaPronta-3.17.8.exe.gz",
-    "sha256": "9ecd4e9d88fb91f8d6511a60f8510af3af9856890c06dc5fc3368fc201fc2ee9",
-    "tamanho": 96469504
+    "versao": "3.17.9",
+    "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/77ba41f5a44a0f538f8da49c7a688c753b0e43db/download/MesaPronta-3.17.9.exe.gz",
+    "sha256": "a338be3c115ba914f52f28753f99b111b0cc23f6f2f0467f634b8fd61f1581b1",
+    "tamanho": 96487424
   },
   "x86": {
     "versao_atual": "3.17.9",
     "download": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/main/download/MesaPronta-32bits.zip",
     "mensagem": "Versão 3.17.9 (Windows de 32 bits): histórico das entregas. O Delivery mostra quem pôs ou tirou o entregador e quem marcou a saída e a entrega, com a hora. Seus dados continuam.",
     "exe": {
-      "versao": "3.17.8",
-      "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/7d0068f63ba8a60e5ef3eca8b8bd8c845bae3f08/download/MesaPronta-3.17.8-32bits.exe.gz",
-      "sha256": "cddb7d3238d2df4bba0ea23dccfd8dd5f6e9be470b7a10b53e904c42f9210848",
-      "tamanho": 79481856
+      "versao": "3.17.9",
+      "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/77ba41f5a44a0f538f8da49c7a688c753b0e43db/download/MesaPronta-3.17.9-32bits.exe.gz",
+      "sha256": "dac87ade44073a05031393b4db6833e30b1792c078c5c25397ff7b90834b00f9",
+      "tamanho": 79499776
     }
   }
 }
