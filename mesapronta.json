@@ -5,20 +5,20 @@
   "revogados": [],
   "url_compra": "https://app.mesapronta.net/comprar?p=restaurante",
   "exe": {
-    "versao": "3.17.7",
-    "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/3bd56729621cfc16fc1881be26869780fd73450d/download/MesaPronta-3.17.7.exe.gz",
-    "sha256": "b2d73359e9d0f11db6f13dbf78d58f715cffc267f65e57655adb4a117ec65354",
-    "tamanho": 96449024
+    "versao": "3.17.8",
+    "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/7d0068f63ba8a60e5ef3eca8b8bd8c845bae3f08/download/MesaPronta-3.17.8.exe.gz",
+    "sha256": "9ecd4e9d88fb91f8d6511a60f8510af3af9856890c06dc5fc3368fc201fc2ee9",
+    "tamanho": 96469504
   },
   "x86": {
     "versao_atual": "3.17.8",
     "download": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/main/download/MesaPronta-32bits.zip",
     "mensagem": "Versão 3.17.8 (Windows de 32 bits): app do entregador corrigido (pedido pago no aplicativo, entregador repetido, entregas da marca parceira) e comanda da cozinha com meio a meio marcado e itens em destaque. Seus dados continuam.",
     "exe": {
-      "versao": "3.17.7",
-      "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/3bd56729621cfc16fc1881be26869780fd73450d/download/MesaPronta-3.17.7-32bits.exe.gz",
-      "sha256": "a27048dfd6796875d5e5b39ca9b4124b0776eee11dbb38b4c85743354e14b356",
-      "tamanho": 79461376
+      "versao": "3.17.8",
+      "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/7d0068f63ba8a60e5ef3eca8b8bd8c845bae3f08/download/MesaPronta-3.17.8-32bits.exe.gz",
+      "sha256": "cddb7d3238d2df4bba0ea23dccfd8dd5f6e9be470b7a10b53e904c42f9210848",
+      "tamanho": 79481856
     }
   }
 }
