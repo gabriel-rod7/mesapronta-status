@@ -1,7 +1,7 @@
 {
-  "versao_atual": "3.18.0",
+  "versao_atual": "3.18.1",
   "download": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/main/download/MesaPronta.zip",
-  "mensagem": "Versão 3.18.0: entregadores pelo dia da entrega, pedidos por plataforma, busca por nome no novo delivery e telefone de outro país. Seus dados continuam.",
+  "mensagem": "Versão 3.18.1: promoção em dobro (compre 1 e leve 2) por dia da semana, em Cupons e fidelidade. Seus dados continuam.",
   "revogados": [],
   "url_compra": "https://app.mesapronta.net/comprar?p=restaurante",
   "exe": {
@@ -11,9 +11,9 @@
     "tamanho": 96504320
   },
   "x86": {
-    "versao_atual": "3.18.0",
+    "versao_atual": "3.18.1",
     "download": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/main/download/MesaPronta-32bits.zip",
-    "mensagem": "Versão 3.18.0 (Windows de 32 bits): entregadores pelo dia da entrega, pedidos por plataforma, busca por nome no novo delivery e telefone de outro país. Seus dados continuam.",
+    "mensagem": "Versão 3.18.1 (Windows de 32 bits): promoção em dobro (compre 1 e leve 2) por dia da semana, em Cupons e fidelidade. Seus dados continuam.",
     "exe": {
       "versao": "3.18.0",
       "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/0e0503ea144741a5ac1c8180b85cf6dcad34454c/download/MesaPronta-3.18.0-32bits.exe.gz",
