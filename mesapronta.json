@@ -5,20 +5,20 @@
   "revogados": [],
   "url_compra": "https://app.mesapronta.net/comprar?p=restaurante",
   "exe": {
-    "versao": "3.17.9",
-    "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/77ba41f5a44a0f538f8da49c7a688c753b0e43db/download/MesaPronta-3.17.9.exe.gz",
-    "sha256": "a338be3c115ba914f52f28753f99b111b0cc23f6f2f0467f634b8fd61f1581b1",
-    "tamanho": 96487424
+    "versao": "3.18.0",
+    "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/0e0503ea144741a5ac1c8180b85cf6dcad34454c/download/MesaPronta-3.18.0.exe.gz",
+    "sha256": "f11fbdb982ed0140d26a8d4a3883b488e4b1aac2a8a46160bb188196ba7675ba",
+    "tamanho": 96504320
   },
   "x86": {
     "versao_atual": "3.18.0",
     "download": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/main/download/MesaPronta-32bits.zip",
     "mensagem": "Versão 3.18.0 (Windows de 32 bits): entregadores pelo dia da entrega, pedidos por plataforma, busca por nome no novo delivery e telefone de outro país. Seus dados continuam.",
     "exe": {
-      "versao": "3.17.9",
-      "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/77ba41f5a44a0f538f8da49c7a688c753b0e43db/download/MesaPronta-3.17.9-32bits.exe.gz",
-      "sha256": "dac87ade44073a05031393b4db6833e30b1792c078c5c25397ff7b90834b00f9",
-      "tamanho": 79499776
+      "versao": "3.18.0",
+      "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/0e0503ea144741a5ac1c8180b85cf6dcad34454c/download/MesaPronta-3.18.0-32bits.exe.gz",
+      "sha256": "5aa60adf14024d5efedc06bfbb34f60132c1b2eddf132737d8f9be37a05c631d",
+      "tamanho": 79516672
     }
   }
 }
