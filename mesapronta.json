@@ -5,20 +5,20 @@
   "revogados": [],
   "url_compra": "https://app.mesapronta.net/comprar?p=restaurante",
   "exe": {
-    "versao": "3.18.0",
-    "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/0e0503ea144741a5ac1c8180b85cf6dcad34454c/download/MesaPronta-3.18.0.exe.gz",
-    "sha256": "f11fbdb982ed0140d26a8d4a3883b488e4b1aac2a8a46160bb188196ba7675ba",
-    "tamanho": 96504320
+    "versao": "3.18.1",
+    "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/e03170d49ca6532eccae1e4970a0b961e91f4cce/download/MesaPronta-3.18.1.exe.gz",
+    "sha256": "acef4a30a7190b67549610c31246c0a73eb283f6470209c23f7a5f1249ac3371",
+    "tamanho": 96521728
   },
   "x86": {
     "versao_atual": "3.18.1",
     "download": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/main/download/MesaPronta-32bits.zip",
     "mensagem": "Versão 3.18.1 (Windows de 32 bits): promoção em dobro (compre 1 e leve 2) por dia da semana, em Cupons e fidelidade. Seus dados continuam.",
     "exe": {
-      "versao": "3.18.0",
-      "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/0e0503ea144741a5ac1c8180b85cf6dcad34454c/download/MesaPronta-3.18.0-32bits.exe.gz",
-      "sha256": "5aa60adf14024d5efedc06bfbb34f60132c1b2eddf132737d8f9be37a05c631d",
-      "tamanho": 79516672
+      "versao": "3.18.1",
+      "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/e03170d49ca6532eccae1e4970a0b961e91f4cce/download/MesaPronta-3.18.1-32bits.exe.gz",
+      "sha256": "e2bf2d55f46c06215602dfe84b4c38b732f87fdd4126b888551b7c7f0df1ef06",
+      "tamanho": 79534080
     }
   }
 }
