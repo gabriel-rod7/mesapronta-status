@@ -5,20 +5,20 @@
   "revogados": [],
   "url_compra": "https://app.mesapronta.net/comprar?p=restaurante",
   "exe": {
-    "versao": "3.18.1",
-    "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/e03170d49ca6532eccae1e4970a0b961e91f4cce/download/MesaPronta-3.18.1.exe.gz",
-    "sha256": "acef4a30a7190b67549610c31246c0a73eb283f6470209c23f7a5f1249ac3371",
-    "tamanho": 96521728
+    "versao": "3.18.2",
+    "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/247e45ad9e89ebaf5a3367dc55e4781c6d0ae129/download/MesaPronta-3.18.2.exe.gz",
+    "sha256": "27c2c69c004aa232777cdf6d7dcb22e120315e1279696045a8244cdf552dedd1",
+    "tamanho": 96524288
   },
   "x86": {
     "versao_atual": "3.18.2",
     "download": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/main/download/MesaPronta-32bits.zip",
     "mensagem": "Versão 3.18.2 (Windows de 32 bits): em Cadastros > Produtos, a lista sai organizada por categoria e o filtro acha pelo nome da categoria. Seus dados continuam.",
     "exe": {
-      "versao": "3.18.1",
-      "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/e03170d49ca6532eccae1e4970a0b961e91f4cce/download/MesaPronta-3.18.1-32bits.exe.gz",
-      "sha256": "e2bf2d55f46c06215602dfe84b4c38b732f87fdd4126b888551b7c7f0df1ef06",
-      "tamanho": 79534080
+      "versao": "3.18.2",
+      "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/247e45ad9e89ebaf5a3367dc55e4781c6d0ae129/download/MesaPronta-3.18.2-32bits.exe.gz",
+      "sha256": "72eb56234b1e546d2a423c9396c2d18a2df38a9b3ac9d7eb2087c8409418098b",
+      "tamanho": 79536128
     }
   }
 }
