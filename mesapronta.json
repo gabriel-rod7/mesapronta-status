@@ -1,7 +1,7 @@
 {
-  "versao_atual": "3.18.2",
+  "versao_atual": "3.18.3",
   "download": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/main/download/MesaPronta.zip",
-  "mensagem": "Versão 3.18.2: em Cadastros > Produtos, a lista sai organizada por categoria e o filtro acha pelo nome da categoria. Seus dados continuam.",
+  "mensagem": "Versão 3.18.3: categorias do Financeiro editáveis, adicional só em alguns tamanhos (borda da pizza) e o relatório de quem fez cada etapa na cozinha. Seus dados continuam.",
   "revogados": [],
   "url_compra": "https://app.mesapronta.net/comprar?p=restaurante",
   "exe": {
@@ -11,9 +11,9 @@
     "tamanho": 96524288
   },
   "x86": {
-    "versao_atual": "3.18.2",
+    "versao_atual": "3.18.3",
     "download": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/main/download/MesaPronta-32bits.zip",
-    "mensagem": "Versão 3.18.2 (Windows de 32 bits): em Cadastros > Produtos, a lista sai organizada por categoria e o filtro acha pelo nome da categoria. Seus dados continuam.",
+    "mensagem": "Versão 3.18.3 (Windows de 32 bits): categorias do Financeiro editáveis, adicional só em alguns tamanhos (borda da pizza) e o relatório de quem fez cada etapa na cozinha. Seus dados continuam.",
     "exe": {
       "versao": "3.18.2",
       "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/247e45ad9e89ebaf5a3367dc55e4781c6d0ae129/download/MesaPronta-3.18.2-32bits.exe.gz",
