@@ -5,20 +5,20 @@
   "revogados": [],
   "url_compra": "https://app.mesapronta.net/comprar?p=restaurante",
   "exe": {
-    "versao": "3.18.2",
-    "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/247e45ad9e89ebaf5a3367dc55e4781c6d0ae129/download/MesaPronta-3.18.2.exe.gz",
-    "sha256": "27c2c69c004aa232777cdf6d7dcb22e120315e1279696045a8244cdf552dedd1",
-    "tamanho": 96524288
+    "versao": "3.18.3",
+    "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/d08f4e240b078637cffa6047a3f751c902112810/download/MesaPronta-3.18.3.exe.gz",
+    "sha256": "0bd4cb851341382f797a6ed098a843a1758549fcf4a017d09e8449cc9eae0324",
+    "tamanho": 96539648
   },
   "x86": {
     "versao_atual": "3.18.3",
     "download": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/main/download/MesaPronta-32bits.zip",
     "mensagem": "Versão 3.18.3 (Windows de 32 bits): categorias do Financeiro editáveis, adicional só em alguns tamanhos (borda da pizza) e o relatório de quem fez cada etapa na cozinha. Seus dados continuam.",
     "exe": {
-      "versao": "3.18.2",
-      "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/247e45ad9e89ebaf5a3367dc55e4781c6d0ae129/download/MesaPronta-3.18.2-32bits.exe.gz",
-      "sha256": "72eb56234b1e546d2a423c9396c2d18a2df38a9b3ac9d7eb2087c8409418098b",
-      "tamanho": 79536128
+      "versao": "3.18.3",
+      "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/d08f4e240b078637cffa6047a3f751c902112810/download/MesaPronta-3.18.3-32bits.exe.gz",
+      "sha256": "1ed7fb1e74acc1671aa8c0fc893fa8c46eed0a0a8618fcdb9fe79604d465d7d4",
+      "tamanho": 79552000
     }
   }
 }
