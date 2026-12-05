@@ -1,7 +1,7 @@
 {
-  "versao_atual": "3.18.3",
+  "versao_atual": "3.18.4",
   "download": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/main/download/MesaPronta.zip",
-  "mensagem": "Versão 3.18.3: categorias do Financeiro editáveis, adicional só em alguns tamanhos (borda da pizza) e o relatório de quem fez cada etapa na cozinha. Seus dados continuam.",
+  "mensagem": "Versão 3.18.4: botão \"Retirado pelo cliente\" nos pedidos de retirada do Delivery, forma de pagamento não fica como dinheiro e fiado ao mesmo tempo, e a atualização automática não prende mais a tela. Seus dados continuam.",
   "revogados": [],
   "url_compra": "https://app.mesapronta.net/comprar?p=restaurante",
   "exe": {
@@ -11,9 +11,9 @@
     "tamanho": 96539648
   },
   "x86": {
-    "versao_atual": "3.18.3",
+    "versao_atual": "3.18.4",
     "download": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/main/download/MesaPronta-32bits.zip",
-    "mensagem": "Versão 3.18.3 (Windows de 32 bits): categorias do Financeiro editáveis, adicional só em alguns tamanhos (borda da pizza) e o relatório de quem fez cada etapa na cozinha. Seus dados continuam.",
+    "mensagem": "Versão 3.18.4 (Windows de 32 bits): botão \"Retirado pelo cliente\" nos pedidos de retirada do Delivery, forma de pagamento não fica como dinheiro e fiado ao mesmo tempo, e a atualização automática não prende mais a tela. Seus dados continuam.",
     "exe": {
       "versao": "3.18.3",
       "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/d08f4e240b078637cffa6047a3f751c902112810/download/MesaPronta-3.18.3-32bits.exe.gz",
