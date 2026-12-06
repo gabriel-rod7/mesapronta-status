@@ -5,20 +5,20 @@
   "revogados": [],
   "url_compra": "https://app.mesapronta.net/comprar?p=restaurante",
   "exe": {
-    "versao": "3.18.4",
-    "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/14089a65b35dc7670d0a7ef678714a8d9f8186b7/download/MesaPronta-3.18.4.exe.gz",
-    "sha256": "558fd399b03a0d4d2ab31481ba1f4896b61808cb63a829446f7466a0321fa9b8",
-    "tamanho": 96542208
+    "versao": "3.18.5",
+    "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/7708a4e7e07c6c834727183145049b35932ca31c/download/MesaPronta-3.18.5.exe.gz",
+    "sha256": "fdb26cd689b2c0183b961ef781a3965330ec186209915695e82d790b653c18a8",
+    "tamanho": 96549888
   },
   "x86": {
     "versao_atual": "3.18.5",
     "download": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/main/download/MesaPronta-32bits.zip",
     "mensagem": "Versão 3.18.5 (Windows de 32 bits): botão \"Concluir parados\" na tela da cozinha e opção no fechamento do caixa para tirar da cozinha os pedidos que já foram fechados. Seus dados continuam.",
     "exe": {
-      "versao": "3.18.4",
-      "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/14089a65b35dc7670d0a7ef678714a8d9f8186b7/download/MesaPronta-3.18.4-32bits.exe.gz",
-      "sha256": "2894df57e172ac213e0d2825bb4f1a1ab2c11540466f84acca38669996c44d48",
-      "tamanho": 79554560
+      "versao": "3.18.5",
+      "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/7708a4e7e07c6c834727183145049b35932ca31c/download/MesaPronta-3.18.5-32bits.exe.gz",
+      "sha256": "d6844883ee89d73d3844c664a3a01754f3879b1d6d02ce22553e65d5e87dd8dc",
+      "tamanho": 79561728
     }
   }
 }
