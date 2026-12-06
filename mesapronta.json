@@ -1,7 +1,7 @@
 {
-  "versao_atual": "3.18.4",
+  "versao_atual": "3.18.5",
   "download": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/main/download/MesaPronta.zip",
-  "mensagem": "Versão 3.18.4: botão \"Retirado pelo cliente\" nos pedidos de retirada do Delivery, forma de pagamento não fica como dinheiro e fiado ao mesmo tempo, e a atualização automática não prende mais a tela. Seus dados continuam.",
+  "mensagem": "Versão 3.18.5: botão \"Concluir parados\" na tela da cozinha e opção no fechamento do caixa para tirar da cozinha os pedidos que já foram fechados. Seus dados continuam.",
   "revogados": [],
   "url_compra": "https://app.mesapronta.net/comprar?p=restaurante",
   "exe": {
@@ -11,9 +11,9 @@
     "tamanho": 96542208
   },
   "x86": {
-    "versao_atual": "3.18.4",
+    "versao_atual": "3.18.5",
     "download": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/main/download/MesaPronta-32bits.zip",
-    "mensagem": "Versão 3.18.4 (Windows de 32 bits): botão \"Retirado pelo cliente\" nos pedidos de retirada do Delivery, forma de pagamento não fica como dinheiro e fiado ao mesmo tempo, e a atualização automática não prende mais a tela. Seus dados continuam.",
+    "mensagem": "Versão 3.18.5 (Windows de 32 bits): botão \"Concluir parados\" na tela da cozinha e opção no fechamento do caixa para tirar da cozinha os pedidos que já foram fechados. Seus dados continuam.",
     "exe": {
       "versao": "3.18.4",
       "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/14089a65b35dc7670d0a7ef678714a8d9f8186b7/download/MesaPronta-3.18.4-32bits.exe.gz",
