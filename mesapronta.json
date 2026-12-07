@@ -1,7 +1,7 @@
 {
-  "versao_atual": "3.18.5",
+  "versao_atual": "3.18.6",
   "download": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/main/download/MesaPronta.zip",
-  "mensagem": "Versão 3.18.5: botão \"Concluir parados\" na tela da cozinha e opção no fechamento do caixa para tirar da cozinha os pedidos que já foram fechados. Seus dados continuam.",
+  "mensagem": "Versão 3.18.6: retirada certa na cozinha, \"Só a minha etapa\" no KDS, delivery ou retirada com pagamento previsto, reabrir pedido pago, \"o dia vira às\" nos relatórios e \"Colar cardápio\". Seus dados continuam.",
   "revogados": [],
   "url_compra": "https://app.mesapronta.net/comprar?p=restaurante",
   "exe": {
@@ -11,9 +11,9 @@
     "tamanho": 96549888
   },
   "x86": {
-    "versao_atual": "3.18.5",
+    "versao_atual": "3.18.6",
     "download": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/main/download/MesaPronta-32bits.zip",
-    "mensagem": "Versão 3.18.5 (Windows de 32 bits): botão \"Concluir parados\" na tela da cozinha e opção no fechamento do caixa para tirar da cozinha os pedidos que já foram fechados. Seus dados continuam.",
+    "mensagem": "Versão 3.18.6 (Windows de 32 bits): retirada certa na cozinha, \"Só a minha etapa\" no KDS, delivery ou retirada com pagamento previsto, reabrir pedido pago, \"o dia vira às\" nos relatórios e \"Colar cardápio\". Seus dados continuam.",
     "exe": {
       "versao": "3.18.5",
       "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/7708a4e7e07c6c834727183145049b35932ca31c/download/MesaPronta-3.18.5-32bits.exe.gz",
