@@ -5,20 +5,20 @@
   "revogados": [],
   "url_compra": "https://app.mesapronta.net/comprar?p=restaurante",
   "exe": {
-    "versao": "3.18.6",
-    "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/84f9a2b9aaad1bc7869c0bfb1a12fc6fc66d7aba/download/MesaPronta-3.18.6.exe.gz",
-    "sha256": "198af1a548e948b4f7d12300e159ab2b47f47733dc88b2098b1ac894f00f5eeb",
-    "tamanho": 96567296
+    "versao": "3.18.7",
+    "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/4732b8a92aa4835fd68eb5623ae1870d95ce75f3/download/MesaPronta-3.18.7.exe.gz",
+    "sha256": "189f771d7ec9697bbef365d27e9c0c139ef5b052b8391e5e4c046144dd801795",
+    "tamanho": 96579584
   },
   "x86": {
     "versao_atual": "3.18.7",
     "download": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/main/download/MesaPronta-32bits.zip",
     "mensagem": "Versão 3.18.7 (Windows de 32 bits): as pizzas da marca parceira passam pelas etapas da cozinha (forno), a tela de todos os setores não pula etapa, resumo da produção e letra maior na cozinha, e as marcas no fechamento do caixa. Seus dados continuam.",
     "exe": {
-      "versao": "3.18.6",
-      "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/84f9a2b9aaad1bc7869c0bfb1a12fc6fc66d7aba/download/MesaPronta-3.18.6-32bits.exe.gz",
-      "sha256": "e3c30e49b4f4751c6a891b3e0ae59ffab602cadf4a964bda708efd6ead4f26c0",
-      "tamanho": 79579136
+      "versao": "3.18.7",
+      "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/4732b8a92aa4835fd68eb5623ae1870d95ce75f3/download/MesaPronta-3.18.7-32bits.exe.gz",
+      "sha256": "8154ae147f2833be6dd3fe5f8204d930a1c3a3520d92bfadda7d947a04404e9c",
+      "tamanho": 79591936
     }
   }
 }
