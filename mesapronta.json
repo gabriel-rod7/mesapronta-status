@@ -5,20 +5,20 @@
   "revogados": [],
   "url_compra": "https://app.mesapronta.net/comprar?p=restaurante",
   "exe": {
-    "versao": "3.18.5",
-    "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/7708a4e7e07c6c834727183145049b35932ca31c/download/MesaPronta-3.18.5.exe.gz",
-    "sha256": "fdb26cd689b2c0183b961ef781a3965330ec186209915695e82d790b653c18a8",
-    "tamanho": 96549888
+    "versao": "3.18.6",
+    "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/84f9a2b9aaad1bc7869c0bfb1a12fc6fc66d7aba/download/MesaPronta-3.18.6.exe.gz",
+    "sha256": "198af1a548e948b4f7d12300e159ab2b47f47733dc88b2098b1ac894f00f5eeb",
+    "tamanho": 96567296
   },
   "x86": {
     "versao_atual": "3.18.6",
     "download": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/main/download/MesaPronta-32bits.zip",
     "mensagem": "Versão 3.18.6 (Windows de 32 bits): retirada certa na cozinha, \"Só a minha etapa\" no KDS, delivery ou retirada com pagamento previsto, reabrir pedido pago, \"o dia vira às\" nos relatórios e \"Colar cardápio\". Seus dados continuam.",
     "exe": {
-      "versao": "3.18.5",
-      "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/7708a4e7e07c6c834727183145049b35932ca31c/download/MesaPronta-3.18.5-32bits.exe.gz",
-      "sha256": "d6844883ee89d73d3844c664a3a01754f3879b1d6d02ce22553e65d5e87dd8dc",
-      "tamanho": 79561728
+      "versao": "3.18.6",
+      "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/84f9a2b9aaad1bc7869c0bfb1a12fc6fc66d7aba/download/MesaPronta-3.18.6-32bits.exe.gz",
+      "sha256": "e3c30e49b4f4751c6a891b3e0ae59ffab602cadf4a964bda708efd6ead4f26c0",
+      "tamanho": 79579136
     }
   }
 }
