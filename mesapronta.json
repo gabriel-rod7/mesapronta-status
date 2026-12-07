@@ -1,7 +1,7 @@
 {
-  "versao_atual": "3.18.6",
+  "versao_atual": "3.18.7",
   "download": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/main/download/MesaPronta.zip",
-  "mensagem": "Versão 3.18.6: retirada certa na cozinha, \"Só a minha etapa\" no KDS, delivery ou retirada com pagamento previsto, reabrir pedido pago, \"o dia vira às\" nos relatórios e \"Colar cardápio\". Seus dados continuam.",
+  "mensagem": "Versão 3.18.7: as pizzas da marca parceira passam pelas etapas da cozinha (forno), a tela de todos os setores não pula etapa, resumo da produção e letra maior na cozinha, e as marcas no fechamento do caixa. Seus dados continuam.",
   "revogados": [],
   "url_compra": "https://app.mesapronta.net/comprar?p=restaurante",
   "exe": {
@@ -11,9 +11,9 @@
     "tamanho": 96567296
   },
   "x86": {
-    "versao_atual": "3.18.6",
+    "versao_atual": "3.18.7",
     "download": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/main/download/MesaPronta-32bits.zip",
-    "mensagem": "Versão 3.18.6 (Windows de 32 bits): retirada certa na cozinha, \"Só a minha etapa\" no KDS, delivery ou retirada com pagamento previsto, reabrir pedido pago, \"o dia vira às\" nos relatórios e \"Colar cardápio\". Seus dados continuam.",
+    "mensagem": "Versão 3.18.7 (Windows de 32 bits): as pizzas da marca parceira passam pelas etapas da cozinha (forno), a tela de todos os setores não pula etapa, resumo da produção e letra maior na cozinha, e as marcas no fechamento do caixa. Seus dados continuam.",
     "exe": {
       "versao": "3.18.6",
       "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/84f9a2b9aaad1bc7869c0bfb1a12fc6fc66d7aba/download/MesaPronta-3.18.6-32bits.exe.gz",
