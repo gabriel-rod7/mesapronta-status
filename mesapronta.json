@@ -5,20 +5,20 @@
   "revogados": [],
   "url_compra": "https://app.mesapronta.net/comprar?p=restaurante",
   "exe": {
-    "versao": "3.18.7",
-    "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/4732b8a92aa4835fd68eb5623ae1870d95ce75f3/download/MesaPronta-3.18.7.exe.gz",
-    "sha256": "189f771d7ec9697bbef365d27e9c0c139ef5b052b8391e5e4c046144dd801795",
-    "tamanho": 96579584
+    "versao": "3.18.8",
+    "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/961cec693967c0bc5ff09f543a321a8dbbb86308/download/MesaPronta-3.18.8.exe.gz",
+    "sha256": "6ae3c22287373bb26d0f7f388ba8368a5bcc38ba8bf50b314adad6ef0a18e3c8",
+    "tamanho": 96587264
   },
   "x86": {
     "versao_atual": "3.18.8",
     "download": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/main/download/MesaPronta-32bits.zip",
     "mensagem": "Versão 3.18.8 (Windows de 32 bits): o cliente do cardápio online recebe aviso automático quando o pedido muda, \"Alta demanda\" com um toque, entrega grátis a partir de um valor e selo dos mais pedidos. Seus dados continuam.",
     "exe": {
-      "versao": "3.18.7",
-      "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/4732b8a92aa4835fd68eb5623ae1870d95ce75f3/download/MesaPronta-3.18.7-32bits.exe.gz",
-      "sha256": "8154ae147f2833be6dd3fe5f8204d930a1c3a3520d92bfadda7d947a04404e9c",
-      "tamanho": 79591936
+      "versao": "3.18.8",
+      "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/961cec693967c0bc5ff09f543a321a8dbbb86308/download/MesaPronta-3.18.8-32bits.exe.gz",
+      "sha256": "f34f7a4cfe775a650c28567e626591e67d61d203f53528adae3711e434306924",
+      "tamanho": 79599616
     }
   }
 }
