@@ -1,7 +1,7 @@
 {
-  "versao_atual": "3.18.7",
+  "versao_atual": "3.18.8",
   "download": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/main/download/MesaPronta.zip",
-  "mensagem": "Versão 3.18.7: as pizzas da marca parceira passam pelas etapas da cozinha (forno), a tela de todos os setores não pula etapa, resumo da produção e letra maior na cozinha, e as marcas no fechamento do caixa. Seus dados continuam.",
+  "mensagem": "Versão 3.18.8: o cliente do cardápio online recebe aviso automático quando o pedido muda, \"Alta demanda\" com um toque, entrega grátis a partir de um valor e selo dos mais pedidos. Seus dados continuam.",
   "revogados": [],
   "url_compra": "https://app.mesapronta.net/comprar?p=restaurante",
   "exe": {
@@ -11,9 +11,9 @@
     "tamanho": 96579584
   },
   "x86": {
-    "versao_atual": "3.18.7",
+    "versao_atual": "3.18.8",
     "download": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/main/download/MesaPronta-32bits.zip",
-    "mensagem": "Versão 3.18.7 (Windows de 32 bits): as pizzas da marca parceira passam pelas etapas da cozinha (forno), a tela de todos os setores não pula etapa, resumo da produção e letra maior na cozinha, e as marcas no fechamento do caixa. Seus dados continuam.",
+    "mensagem": "Versão 3.18.8 (Windows de 32 bits): o cliente do cardápio online recebe aviso automático quando o pedido muda, \"Alta demanda\" com um toque, entrega grátis a partir de um valor e selo dos mais pedidos. Seus dados continuam.",
     "exe": {
       "versao": "3.18.7",
       "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/4732b8a92aa4835fd68eb5623ae1870d95ce75f3/download/MesaPronta-3.18.7-32bits.exe.gz",
