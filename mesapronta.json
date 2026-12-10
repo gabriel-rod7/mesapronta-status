@@ -5,20 +5,20 @@
   "revogados": [],
   "url_compra": "https://app.mesapronta.net/comprar?p=restaurante",
   "exe": {
-    "versao": "3.18.8",
-    "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/961cec693967c0bc5ff09f543a321a8dbbb86308/download/MesaPronta-3.18.8.exe.gz",
-    "sha256": "6ae3c22287373bb26d0f7f388ba8368a5bcc38ba8bf50b314adad6ef0a18e3c8",
-    "tamanho": 96587264
+    "versao": "3.18.9",
+    "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/3d225d2e53a5a465cb0d34d2a30e1fd5e2bcb246/download/MesaPronta-3.18.9.exe.gz",
+    "sha256": "527c4b82633db71853f7e791ff2a11b0733b662ee3b334288d586c6e6e3b0fd0",
+    "tamanho": 96589312
   },
   "x86": {
     "versao_atual": "3.18.9",
     "download": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/main/download/MesaPronta-32bits.zip",
     "mensagem": "Versão 3.18.9 (Windows de 32 bits): com o teste grátis terminado, dá para montar o cardápio e a equipe antes de assinar. Seus dados continuam.",
     "exe": {
-      "versao": "3.18.8",
-      "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/961cec693967c0bc5ff09f543a321a8dbbb86308/download/MesaPronta-3.18.8-32bits.exe.gz",
-      "sha256": "f34f7a4cfe775a650c28567e626591e67d61d203f53528adae3711e434306924",
-      "tamanho": 79599616
+      "versao": "3.18.9",
+      "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/3d225d2e53a5a465cb0d34d2a30e1fd5e2bcb246/download/MesaPronta-3.18.9-32bits.exe.gz",
+      "sha256": "5fe56ac37918a49efbf3d912beaa4d071392435179c1b08dfbf82ba722cf949d",
+      "tamanho": 79601152
     }
   }
 }
