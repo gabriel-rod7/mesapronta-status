@@ -5,20 +5,20 @@
   "revogados": [],
   "url_compra": "https://app.mesapronta.net/comprar?p=restaurante",
   "exe": {
-    "versao": "3.18.9",
-    "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/3d225d2e53a5a465cb0d34d2a30e1fd5e2bcb246/download/MesaPronta-3.18.9.exe.gz",
-    "sha256": "527c4b82633db71853f7e791ff2a11b0733b662ee3b334288d586c6e6e3b0fd0",
-    "tamanho": 96589312
+    "versao": "3.19.0",
+    "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/931c1e1bb85a1ff9412d7b04f66ad8a2f431cc49/download/MesaPronta-3.19.0.exe.gz",
+    "sha256": "64a5408726a320683c18c8ff9a6d08d381b4613fe316bc719ce01a15ec7252b4",
+    "tamanho": 96612864
   },
   "x86": {
     "versao_atual": "3.19.0",
     "download": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/main/download/MesaPronta-32bits.zip",
     "mensagem": "Versão 3.19.0 (Windows de 32 bits): valor certo para cobrar nos pedidos de aplicativo com desconto, combos de 2 pizzas na cozinha, itens do pedido juntos e comanda no rolo de etiquetas. Seus dados continuam.",
     "exe": {
-      "versao": "3.18.9",
-      "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/3d225d2e53a5a465cb0d34d2a30e1fd5e2bcb246/download/MesaPronta-3.18.9-32bits.exe.gz",
-      "sha256": "5fe56ac37918a49efbf3d912beaa4d071392435179c1b08dfbf82ba722cf949d",
-      "tamanho": 79601152
+      "versao": "3.19.0",
+      "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/931c1e1bb85a1ff9412d7b04f66ad8a2f431cc49/download/MesaPronta-3.19.0-32bits.exe.gz",
+      "sha256": "f4a5609df1372aabd82c9104e98d9e973a9b71005865295126b7ea332b4a8195",
+      "tamanho": 79625216
     }
   }
 }
