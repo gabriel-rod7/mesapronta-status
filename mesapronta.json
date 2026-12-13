@@ -5,20 +5,20 @@
   "revogados": [],
   "url_compra": "https://app.mesapronta.net/comprar?p=restaurante",
   "exe": {
-    "versao": "3.19.0",
-    "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/931c1e1bb85a1ff9412d7b04f66ad8a2f431cc49/download/MesaPronta-3.19.0.exe.gz",
-    "sha256": "64a5408726a320683c18c8ff9a6d08d381b4613fe316bc719ce01a15ec7252b4",
-    "tamanho": 96612864
+    "versao": "3.20.0",
+    "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/62875a56f98959c4731d35a274c22f5a7f2358f6/download/MesaPronta-3.20.0.exe.gz",
+    "sha256": "53d6f1bf8054ce494be18a64addd4207b7832ddbc9007df5f03b97dca4c82c77",
+    "tamanho": 96701440
   },
   "x86": {
     "versao_atual": "3.20.0",
     "download": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/main/download/MesaPronta-32bits.zip",
     "mensagem": "Versão 3.20.0 (Windows de 32 bits): corrigido o programa que às vezes fechava sozinho logo depois de abrir. E mais: cadastre o cardápio em minutos colando o texto ou por um modelo pronto, começo guiado até a primeira venda, resumo da semana no Início e itens guardados ao sair do pedido. Seus dados continuam.",
     "exe": {
-      "versao": "3.19.0",
-      "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/931c1e1bb85a1ff9412d7b04f66ad8a2f431cc49/download/MesaPronta-3.19.0-32bits.exe.gz",
-      "sha256": "f4a5609df1372aabd82c9104e98d9e973a9b71005865295126b7ea332b4a8195",
-      "tamanho": 79625216
+      "versao": "3.20.0",
+      "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/62875a56f98959c4731d35a274c22f5a7f2358f6/download/MesaPronta-3.20.0-32bits.exe.gz",
+      "sha256": "635cd9d91c5c4dbd03ed4794c5ad81713ed5a5899c42e883bd4757f5bbf89462",
+      "tamanho": 79713792
     }
   }
 }
