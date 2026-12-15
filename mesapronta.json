@@ -1,7 +1,7 @@
 {
-  "versao_atual": "3.20.0",
+  "versao_atual": "3.21.0",
   "download": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/main/download/MesaPronta.zip",
-  "mensagem": "Versão 3.20.0: cadastre o cardápio em minutos colando o texto ou por um modelo pronto, começo guiado até a primeira venda, resumo da semana no Início e itens guardados ao sair do pedido. Seus dados continuam.",
+  "mensagem": "Versão 3.21.0: assistente para ligar a impressora, busca \"Onde fica…?\" no menu, o MesaPronta como app no celular e no computador e a resposta automática do WhatsApp com o link do cardápio. No teste grátis, só contam os dias em que você vende. Seus dados continuam.",
   "revogados": [],
   "url_compra": "https://app.mesapronta.net/comprar?p=restaurante",
   "exe": {
@@ -11,9 +11,9 @@
     "tamanho": 96701440
   },
   "x86": {
-    "versao_atual": "3.20.0",
+    "versao_atual": "3.21.0",
     "download": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/main/download/MesaPronta-32bits.zip",
-    "mensagem": "Versão 3.20.0 (Windows de 32 bits): corrigido o programa que às vezes fechava sozinho logo depois de abrir. E mais: cadastre o cardápio em minutos colando o texto ou por um modelo pronto, começo guiado até a primeira venda, resumo da semana no Início e itens guardados ao sair do pedido. Seus dados continuam.",
+    "mensagem": "Versão 3.21.0 (Windows de 32 bits): assistente para ligar a impressora, busca \"Onde fica…?\" no menu e a resposta automática do WhatsApp com o link do cardápio. No teste grátis, só contam os dias em que você vende. Seus dados continuam.",
     "exe": {
       "versao": "3.20.0",
       "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/62875a56f98959c4731d35a274c22f5a7f2358f6/download/MesaPronta-3.20.0-32bits.exe.gz",
