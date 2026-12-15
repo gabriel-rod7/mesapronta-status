@@ -5,20 +5,20 @@
   "revogados": [],
   "url_compra": "https://app.mesapronta.net/comprar?p=restaurante",
   "exe": {
-    "versao": "3.20.0",
-    "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/62875a56f98959c4731d35a274c22f5a7f2358f6/download/MesaPronta-3.20.0.exe.gz",
-    "sha256": "53d6f1bf8054ce494be18a64addd4207b7832ddbc9007df5f03b97dca4c82c77",
-    "tamanho": 96701440
+    "versao": "3.21.0",
+    "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/68ca22aa3ce6964df65edb1ab9a4f44327e9c4ba/download/MesaPronta-3.21.0.exe.gz",
+    "sha256": "6142d04e675d4239bf4d08234567d1c634ac830cf3bcb4256f1b07d2b8010a54",
+    "tamanho": 96777216
   },
   "x86": {
     "versao_atual": "3.21.0",
     "download": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/main/download/MesaPronta-32bits.zip",
     "mensagem": "Versão 3.21.0 (Windows de 32 bits): assistente para ligar a impressora, busca \"Onde fica…?\" no menu e a resposta automática do WhatsApp com o link do cardápio. No teste grátis, só contam os dias em que você vende. Seus dados continuam.",
     "exe": {
-      "versao": "3.20.0",
-      "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/62875a56f98959c4731d35a274c22f5a7f2358f6/download/MesaPronta-3.20.0-32bits.exe.gz",
-      "sha256": "635cd9d91c5c4dbd03ed4794c5ad81713ed5a5899c42e883bd4757f5bbf89462",
-      "tamanho": 79713792
+      "versao": "3.21.0",
+      "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/68ca22aa3ce6964df65edb1ab9a4f44327e9c4ba/download/MesaPronta-3.21.0-32bits.exe.gz",
+      "sha256": "7f852727443ca6543013f54089870f3fec202bd1dbdd8fe3aed89836ca6a19ae",
+      "tamanho": 79789568
     }
   }
 }
