@@ -5,19 +5,19 @@
   "revogados": [],
   "url_compra": "https://app.mesapronta.net/comprar?p=restaurante",
   "exe": {
-    "versao": "3.21.0",
-    "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/68ca22aa3ce6964df65edb1ab9a4f44327e9c4ba/download/MesaPronta-3.21.0.exe.gz",
-    "sha256": "6142d04e675d4239bf4d08234567d1c634ac830cf3bcb4256f1b07d2b8010a54",
-    "tamanho": 96777216
+    "versao": "3.21.1",
+    "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/15d227ba3c1bd6f31e843545ffe9b8d89db93959/download/MesaPronta-3.21.1.exe.gz",
+    "sha256": "ec41da9b708b88b718f7da1ba1cef6cb2132322be22cd890cc982491d0bff2a8",
+    "tamanho": 96777728
   },
   "x86": {
     "versao_atual": "3.21.1",
     "download": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/main/download/MesaPronta-32bits.zip",
     "mensagem": "Versão 3.21.1 (Windows de 32 bits): na tela da cozinha, o pedido que for todo cancelado sai na hora; se ainda tem outros itens, o cancelado fica riscado e o resto segue normal. Seus dados continuam.",
     "exe": {
-      "versao": "3.21.0",
-      "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/68ca22aa3ce6964df65edb1ab9a4f44327e9c4ba/download/MesaPronta-3.21.0-32bits.exe.gz",
-      "sha256": "7f852727443ca6543013f54089870f3fec202bd1dbdd8fe3aed89836ca6a19ae",
+      "versao": "3.21.1",
+      "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/15d227ba3c1bd6f31e843545ffe9b8d89db93959/download/MesaPronta-3.21.1-32bits.exe.gz",
+      "sha256": "061d25009231296eacf00c8424773ea09781f81846fce0adb51fabc0ff0f1179",
       "tamanho": 79789568
     }
   }
