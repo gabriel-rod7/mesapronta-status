@@ -1,7 +1,7 @@
 {
-  "versao_atual": "3.21.1",
+  "versao_atual": "3.21.2",
   "download": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/main/download/MesaPronta.zip",
-  "mensagem": "Versão 3.21.1: na tela da cozinha, o pedido que for todo cancelado sai na hora; se ainda tem outros itens, o cancelado fica riscado e o resto segue normal. Seus dados continuam.",
+  "mensagem": "Versão 3.21.2: o pedido do iFood só aparece como pronto no iFood quando a cozinha marca tudo pronto ou quando ele sai para entrega; lançar o pagamento não avisa mais o iFood. Seus dados continuam.",
   "revogados": [],
   "url_compra": "https://app.mesapronta.net/comprar?p=restaurante",
   "exe": {
@@ -11,9 +11,9 @@
     "tamanho": 96777728
   },
   "x86": {
-    "versao_atual": "3.21.1",
+    "versao_atual": "3.21.2",
     "download": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/main/download/MesaPronta-32bits.zip",
-    "mensagem": "Versão 3.21.1 (Windows de 32 bits): na tela da cozinha, o pedido que for todo cancelado sai na hora; se ainda tem outros itens, o cancelado fica riscado e o resto segue normal. Seus dados continuam.",
+    "mensagem": "Versão 3.21.2 (Windows de 32 bits): o pedido do iFood só aparece como pronto no iFood quando a cozinha marca tudo pronto ou quando ele sai para entrega; lançar o pagamento não avisa mais o iFood. Seus dados continuam.",
     "exe": {
       "versao": "3.21.1",
       "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/15d227ba3c1bd6f31e843545ffe9b8d89db93959/download/MesaPronta-3.21.1-32bits.exe.gz",
