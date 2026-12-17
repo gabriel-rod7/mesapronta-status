@@ -1,7 +1,7 @@
 {
-  "versao_atual": "3.21.2",
+  "versao_atual": "3.21.3",
   "download": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/main/download/MesaPronta.zip",
-  "mensagem": "Versão 3.21.2: o pedido do iFood só aparece como pronto no iFood quando a cozinha marca tudo pronto ou quando ele sai para entrega; lançar o pagamento não avisa mais o iFood. Seus dados continuam.",
+  "mensagem": "Versão 3.21.3: a conferência da entrega e da retirada sai com a forma de pagamento (cartão ou dinheiro na entrega, Pix, pago no app). Seus dados continuam.",
   "revogados": [],
   "url_compra": "https://app.mesapronta.net/comprar?p=restaurante",
   "exe": {
@@ -11,9 +11,9 @@
     "tamanho": 96777728
   },
   "x86": {
-    "versao_atual": "3.21.2",
+    "versao_atual": "3.21.3",
     "download": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/main/download/MesaPronta-32bits.zip",
-    "mensagem": "Versão 3.21.2 (Windows de 32 bits): o pedido do iFood só aparece como pronto no iFood quando a cozinha marca tudo pronto ou quando ele sai para entrega; lançar o pagamento não avisa mais o iFood. Seus dados continuam.",
+    "mensagem": "Versão 3.21.3 (Windows de 32 bits): a conferência da entrega e da retirada sai com a forma de pagamento (cartão ou dinheiro na entrega, Pix, pago no app). Seus dados continuam.",
     "exe": {
       "versao": "3.21.2",
       "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/dbdc38b2b54c4443bb20ab5d8afde8c65bbbe45b/download/MesaPronta-3.21.2-32bits.exe.gz",
