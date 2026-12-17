@@ -5,20 +5,20 @@
   "revogados": [],
   "url_compra": "https://app.mesapronta.net/comprar?p=restaurante",
   "exe": {
-    "versao": "3.21.2",
-    "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/dbdc38b2b54c4443bb20ab5d8afde8c65bbbe45b/download/MesaPronta-3.21.2.exe.gz",
-    "sha256": "a87daa80a009ab85aebdad9f9a6399c110be771b55f17569e4763d7f6f708ef1",
-    "tamanho": 96777728
+    "versao": "3.21.3",
+    "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/7e737b7c6c57828a3fc2838abe3090af887ad63d/download/MesaPronta-3.21.3.exe.gz",
+    "sha256": "f8b325ab39f258ac3fbaf695b303f451752f54e8c480e6e54fff690ccfe80935",
+    "tamanho": 96778240
   },
   "x86": {
     "versao_atual": "3.21.3",
     "download": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/main/download/MesaPronta-32bits.zip",
     "mensagem": "Versão 3.21.3 (Windows de 32 bits): a conferência da entrega e da retirada sai com a forma de pagamento (cartão ou dinheiro na entrega, Pix, pago no app). Seus dados continuam.",
     "exe": {
-      "versao": "3.21.2",
-      "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/dbdc38b2b54c4443bb20ab5d8afde8c65bbbe45b/download/MesaPronta-3.21.2-32bits.exe.gz",
-      "sha256": "6d3281feecfa371aaf3022b3b443f71dab350a847a8e5364a06a06352ce189a7",
-      "tamanho": 79789568
+      "versao": "3.21.3",
+      "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/7e737b7c6c57828a3fc2838abe3090af887ad63d/download/MesaPronta-3.21.3-32bits.exe.gz",
+      "sha256": "f95edfc297d2e3030ccb410be2577fd8cc843eaf8c08109db5e199b4c54c0fd6",
+      "tamanho": 79790080
     }
   }
 }
