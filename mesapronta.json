@@ -5,19 +5,19 @@
   "revogados": [],
   "url_compra": "https://app.mesapronta.net/comprar?p=restaurante",
   "exe": {
-    "versao": "3.21.4",
-    "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/7e294a28fcd835c2d7ef90f4f3b8d189132a2e6b/download/MesaPronta-3.21.4.exe.gz",
-    "sha256": "e09995e8c42e703b973ae9a708fa1a055536c7d4fc17655a1d07552e38eacc2c",
-    "tamanho": 96779264
+    "versao": "3.21.5",
+    "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/09e14c2ce20c143962eb11c295f99fa99ddc7aef/download/MesaPronta-3.21.5.exe.gz",
+    "sha256": "75ae376fbb1eb998e87afb2f0c30eaf382a043908be7dbfffd3cdec7caffa431",
+    "tamanho": 96779776
   },
   "x86": {
     "versao_atual": "3.21.5",
     "download": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/main/download/MesaPronta-32bits.zip",
     "mensagem": "Versão 3.21.5 (Windows de 32 bits): na conta impressa (conferência, conta da mesa e cupom) cada adicional sai com o próprio preço. Seus dados continuam.",
     "exe": {
-      "versao": "3.21.4",
-      "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/7e294a28fcd835c2d7ef90f4f3b8d189132a2e6b/download/MesaPronta-3.21.4-32bits.exe.gz",
-      "sha256": "585fbe6d1a4ca38b43b968fa0067e104d676875b92139a9fbc35d6efd8580735",
+      "versao": "3.21.5",
+      "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/09e14c2ce20c143962eb11c295f99fa99ddc7aef/download/MesaPronta-3.21.5-32bits.exe.gz",
+      "sha256": "1dbe80d3d8889258670db06af95158a85d010faaf9b9734aed744dcc8a68c759",
       "tamanho": 79791616
     }
   }
