@@ -1,7 +1,7 @@
 {
-  "versao_atual": "3.21.5",
+  "versao_atual": "3.21.6",
   "download": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/main/download/MesaPronta.zip",
-  "mensagem": "Versão 3.21.5: na conta impressa (conferência, conta da mesa e cupom) cada adicional sai com o próprio preço. Seus dados continuam.",
+  "mensagem": "Versão 3.21.6: comanda por pulseira de aproximação (leitor USB no caixa e celular Android do garçom). Seus dados continuam.",
   "revogados": [],
   "url_compra": "https://app.mesapronta.net/comprar?p=restaurante",
   "exe": {
@@ -11,9 +11,9 @@
     "tamanho": 96779776
   },
   "x86": {
-    "versao_atual": "3.21.5",
+    "versao_atual": "3.21.6",
     "download": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/main/download/MesaPronta-32bits.zip",
-    "mensagem": "Versão 3.21.5 (Windows de 32 bits): na conta impressa (conferência, conta da mesa e cupom) cada adicional sai com o próprio preço. Seus dados continuam.",
+    "mensagem": "Versão 3.21.6 (Windows de 32 bits): comanda por pulseira de aproximação (leitor USB no caixa e celular Android do garçom). Seus dados continuam.",
     "exe": {
       "versao": "3.21.5",
       "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/09e14c2ce20c143962eb11c295f99fa99ddc7aef/download/MesaPronta-3.21.5-32bits.exe.gz",
