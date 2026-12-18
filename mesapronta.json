@@ -5,20 +5,20 @@
   "revogados": [],
   "url_compra": "https://app.mesapronta.net/comprar?p=restaurante",
   "exe": {
-    "versao": "3.21.3",
-    "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/7e737b7c6c57828a3fc2838abe3090af887ad63d/download/MesaPronta-3.21.3.exe.gz",
-    "sha256": "f8b325ab39f258ac3fbaf695b303f451752f54e8c480e6e54fff690ccfe80935",
-    "tamanho": 96778240
+    "versao": "3.21.4",
+    "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/7e294a28fcd835c2d7ef90f4f3b8d189132a2e6b/download/MesaPronta-3.21.4.exe.gz",
+    "sha256": "e09995e8c42e703b973ae9a708fa1a055536c7d4fc17655a1d07552e38eacc2c",
+    "tamanho": 96779264
   },
   "x86": {
     "versao_atual": "3.21.4",
     "download": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/main/download/MesaPronta-32bits.zip",
     "mensagem": "Versão 3.21.4 (Windows de 32 bits): o Compre Sem Fila mostra Enviado quando a entrega sai, o combo sai com a descrição na via da cozinha e o pedido pago abre inteiro na tela Pedidos. Seus dados continuam.",
     "exe": {
-      "versao": "3.21.3",
-      "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/7e737b7c6c57828a3fc2838abe3090af887ad63d/download/MesaPronta-3.21.3-32bits.exe.gz",
-      "sha256": "f95edfc297d2e3030ccb410be2577fd8cc843eaf8c08109db5e199b4c54c0fd6",
-      "tamanho": 79790080
+      "versao": "3.21.4",
+      "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/7e294a28fcd835c2d7ef90f4f3b8d189132a2e6b/download/MesaPronta-3.21.4-32bits.exe.gz",
+      "sha256": "585fbe6d1a4ca38b43b968fa0067e104d676875b92139a9fbc35d6efd8580735",
+      "tamanho": 79791616
     }
   }
 }
