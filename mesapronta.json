@@ -1,7 +1,7 @@
 {
-  "versao_atual": "3.21.4",
+  "versao_atual": "3.21.5",
   "download": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/main/download/MesaPronta.zip",
-  "mensagem": "Versão 3.21.4: o Compre Sem Fila mostra Enviado quando a entrega sai, o combo sai com a descrição na via da cozinha e o pedido pago abre inteiro na tela Pedidos. Seus dados continuam.",
+  "mensagem": "Versão 3.21.5: na conta impressa (conferência, conta da mesa e cupom) cada adicional sai com o próprio preço. Seus dados continuam.",
   "revogados": [],
   "url_compra": "https://app.mesapronta.net/comprar?p=restaurante",
   "exe": {
@@ -11,9 +11,9 @@
     "tamanho": 96779264
   },
   "x86": {
-    "versao_atual": "3.21.4",
+    "versao_atual": "3.21.5",
     "download": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/main/download/MesaPronta-32bits.zip",
-    "mensagem": "Versão 3.21.4 (Windows de 32 bits): o Compre Sem Fila mostra Enviado quando a entrega sai, o combo sai com a descrição na via da cozinha e o pedido pago abre inteiro na tela Pedidos. Seus dados continuam.",
+    "mensagem": "Versão 3.21.5 (Windows de 32 bits): na conta impressa (conferência, conta da mesa e cupom) cada adicional sai com o próprio preço. Seus dados continuam.",
     "exe": {
       "versao": "3.21.4",
       "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/7e294a28fcd835c2d7ef90f4f3b8d189132a2e6b/download/MesaPronta-3.21.4-32bits.exe.gz",
