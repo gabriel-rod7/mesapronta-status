@@ -1,7 +1,7 @@
 {
-  "versao_atual": "3.21.6",
+  "versao_atual": "3.21.7",
   "download": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/main/download/MesaPronta.zip",
-  "mensagem": "Versão 3.21.6: comanda por pulseira de aproximação (leitor USB no caixa e celular Android do garçom). Seus dados continuam.",
+  "mensagem": "Versão 3.21.7: código de barras ou QR code na etiqueta de validade; passe o leitor e veja a quantidade em estoque. Seus dados continuam.",
   "revogados": [],
   "url_compra": "https://app.mesapronta.net/comprar?p=restaurante",
   "exe": {
@@ -11,9 +11,9 @@
     "tamanho": 96786944
   },
   "x86": {
-    "versao_atual": "3.21.6",
+    "versao_atual": "3.21.7",
     "download": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/main/download/MesaPronta-32bits.zip",
-    "mensagem": "Versão 3.21.6 (Windows de 32 bits): comanda por pulseira de aproximação (leitor USB no caixa e celular Android do garçom). Seus dados continuam.",
+    "mensagem": "Versão 3.21.7 (Windows de 32 bits): código de barras ou QR code na etiqueta de validade; passe o leitor e veja a quantidade em estoque. Seus dados continuam.",
     "exe": {
       "versao": "3.21.6",
       "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/457cb091d1f900dfa84c6c4449cedd43c639179d/download/MesaPronta-3.21.6-32bits.exe.gz",
