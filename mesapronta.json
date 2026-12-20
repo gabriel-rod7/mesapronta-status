@@ -5,20 +5,20 @@
   "revogados": [],
   "url_compra": "https://app.mesapronta.net/comprar?p=restaurante",
   "exe": {
-    "versao": "3.21.6",
-    "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/457cb091d1f900dfa84c6c4449cedd43c639179d/download/MesaPronta-3.21.6.exe.gz",
-    "sha256": "24d786c0f99e30e3f5284c676128f6177f7471f3c7f072cb0b5fb4fdded1d8d1",
-    "tamanho": 96786944
+    "versao": "3.21.7",
+    "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/4d16adc2a8f8d7393643236c433346d9909ad152/download/MesaPronta-3.21.7.exe.gz",
+    "sha256": "d2fad534e1b973453037107681eccdb1dc0f91f02618e88a7ad5fe5643574b8f",
+    "tamanho": 96819200
   },
   "x86": {
     "versao_atual": "3.21.7",
     "download": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/main/download/MesaPronta-32bits.zip",
     "mensagem": "Versão 3.21.7 (Windows de 32 bits): código de barras ou QR code na etiqueta de validade; passe o leitor e veja a quantidade em estoque. Seus dados continuam.",
     "exe": {
-      "versao": "3.21.6",
-      "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/457cb091d1f900dfa84c6c4449cedd43c639179d/download/MesaPronta-3.21.6-32bits.exe.gz",
-      "sha256": "560bd07bf981d3c827cc5bc78478f4f4613e26aa0c8d4eed2fbd8d7167ad1bb1",
-      "tamanho": 79798784
+      "versao": "3.21.7",
+      "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/4d16adc2a8f8d7393643236c433346d9909ad152/download/MesaPronta-3.21.7-32bits.exe.gz",
+      "sha256": "6e6940cda31b62a3f7ae922caed5f86de16c6e15c6a73ff45c9aff9d7fe730cf",
+      "tamanho": 79831040
     }
   }
 }
