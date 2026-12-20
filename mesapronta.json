@@ -1,7 +1,7 @@
 {
-  "versao_atual": "3.21.7",
+  "versao_atual": "3.21.8",
   "download": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/main/download/MesaPronta.zip",
-  "mensagem": "Versão 3.21.7: código de barras ou QR code na etiqueta de validade; passe o leitor e veja a quantidade em estoque. Seus dados continuam.",
+  "mensagem": "Versão 3.21.8: a conta pedida pelo garçom aparece no Início, e o mapa de mesas e os botões ficaram mais fáceis de ler. Seus dados continuam.",
   "revogados": [],
   "url_compra": "https://app.mesapronta.net/comprar?p=restaurante",
   "exe": {
@@ -11,9 +11,9 @@
     "tamanho": 96819200
   },
   "x86": {
-    "versao_atual": "3.21.7",
+    "versao_atual": "3.21.8",
     "download": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/main/download/MesaPronta-32bits.zip",
-    "mensagem": "Versão 3.21.7 (Windows de 32 bits): código de barras ou QR code na etiqueta de validade; passe o leitor e veja a quantidade em estoque. Seus dados continuam.",
+    "mensagem": "Versão 3.21.8 (Windows de 32 bits): a conta pedida pelo garçom aparece no Início, e o mapa de mesas e os botões ficaram mais fáceis de ler. Seus dados continuam.",
     "exe": {
       "versao": "3.21.7",
       "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/4d16adc2a8f8d7393643236c433346d9909ad152/download/MesaPronta-3.21.7-32bits.exe.gz",
