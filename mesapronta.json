@@ -5,20 +5,20 @@
   "revogados": [],
   "url_compra": "https://app.mesapronta.net/comprar?p=restaurante",
   "exe": {
-    "versao": "3.21.7",
-    "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/4d16adc2a8f8d7393643236c433346d9909ad152/download/MesaPronta-3.21.7.exe.gz",
-    "sha256": "d2fad534e1b973453037107681eccdb1dc0f91f02618e88a7ad5fe5643574b8f",
-    "tamanho": 96819200
+    "versao": "3.21.8",
+    "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/1aef0564977fb41c3c7c559ace2f1918286b6371/download/MesaPronta-3.21.8.exe.gz",
+    "sha256": "31de2b1ed694dbb8b77569fbc735b302be17bd271fa1e61ed9d8380bf60234f1",
+    "tamanho": 96820736
   },
   "x86": {
     "versao_atual": "3.21.8",
     "download": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/main/download/MesaPronta-32bits.zip",
     "mensagem": "Versão 3.21.8 (Windows de 32 bits): a conta pedida pelo garçom aparece no Início, e o mapa de mesas e os botões ficaram mais fáceis de ler. Seus dados continuam.",
     "exe": {
-      "versao": "3.21.7",
-      "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/4d16adc2a8f8d7393643236c433346d9909ad152/download/MesaPronta-3.21.7-32bits.exe.gz",
-      "sha256": "6e6940cda31b62a3f7ae922caed5f86de16c6e15c6a73ff45c9aff9d7fe730cf",
-      "tamanho": 79831040
+      "versao": "3.21.8",
+      "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/1aef0564977fb41c3c7c559ace2f1918286b6371/download/MesaPronta-3.21.8-32bits.exe.gz",
+      "sha256": "3100b14d4540c77c5c762ca453fd2b9d02d23ec336be1033c17f3dddbf6950cf",
+      "tamanho": 79832576
     }
   }
 }
