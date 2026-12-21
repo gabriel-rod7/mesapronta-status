@@ -1,7 +1,7 @@
 {
-  "versao_atual": "3.21.8",
+  "versao_atual": "3.21.9",
   "download": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/main/download/MesaPronta.zip",
-  "mensagem": "Versão 3.21.8: a conta pedida pelo garçom aparece no Início, e o mapa de mesas e os botões ficaram mais fáceis de ler. Seus dados continuam.",
+  "mensagem": "Versão 3.21.9: o Delivery ganhou a coluna \"Pronto\", que se enche sozinha quando a cozinha marca o pedido como pronto. Seus dados continuam.",
   "revogados": [],
   "url_compra": "https://app.mesapronta.net/comprar?p=restaurante",
   "exe": {
@@ -11,9 +11,9 @@
     "tamanho": 96820736
   },
   "x86": {
-    "versao_atual": "3.21.8",
+    "versao_atual": "3.21.9",
     "download": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/main/download/MesaPronta-32bits.zip",
-    "mensagem": "Versão 3.21.8 (Windows de 32 bits): a conta pedida pelo garçom aparece no Início, e o mapa de mesas e os botões ficaram mais fáceis de ler. Seus dados continuam.",
+    "mensagem": "Versão 3.21.9 (Windows de 32 bits): o Delivery ganhou a coluna \"Pronto\", que se enche sozinha quando a cozinha marca o pedido como pronto. Seus dados continuam.",
     "exe": {
       "versao": "3.21.8",
       "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/1aef0564977fb41c3c7c559ace2f1918286b6371/download/MesaPronta-3.21.8-32bits.exe.gz",
