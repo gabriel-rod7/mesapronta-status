@@ -5,20 +5,20 @@
   "revogados": [],
   "url_compra": "https://app.mesapronta.net/comprar?p=restaurante",
   "exe": {
-    "versao": "3.21.8",
-    "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/1aef0564977fb41c3c7c559ace2f1918286b6371/download/MesaPronta-3.21.8.exe.gz",
-    "sha256": "31de2b1ed694dbb8b77569fbc735b302be17bd271fa1e61ed9d8380bf60234f1",
-    "tamanho": 96820736
+    "versao": "3.21.9",
+    "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/3deb2629d80449e391eab76842648fa481b9007d/download/MesaPronta-3.21.9.exe.gz",
+    "sha256": "683e5a7113afb91d9c2ac32923901b2dab6b5d6eeafa03d12a1da5a6e4ba2d9b",
+    "tamanho": 96829952
   },
   "x86": {
     "versao_atual": "3.21.9",
     "download": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/main/download/MesaPronta-32bits.zip",
     "mensagem": "Versão 3.21.9 (Windows de 32 bits): o Delivery ganhou a coluna \"Pronto\", que se enche sozinha quando a cozinha marca o pedido como pronto. Seus dados continuam.",
     "exe": {
-      "versao": "3.21.8",
-      "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/1aef0564977fb41c3c7c559ace2f1918286b6371/download/MesaPronta-3.21.8-32bits.exe.gz",
-      "sha256": "3100b14d4540c77c5c762ca453fd2b9d02d23ec336be1033c17f3dddbf6950cf",
-      "tamanho": 79832576
+      "versao": "3.21.9",
+      "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/3deb2629d80449e391eab76842648fa481b9007d/download/MesaPronta-3.21.9-32bits.exe.gz",
+      "sha256": "1446e4bcf43cee2f961b58c9a06bbe38ff609a69ad6bd1a22f37fa63bb3f0d55",
+      "tamanho": 79841792
     }
   }
 }
