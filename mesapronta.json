@@ -1,7 +1,7 @@
 {
-  "versao_atual": "3.21.9",
+  "versao_atual": "3.22.0",
   "download": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/main/download/MesaPronta.zip",
-  "mensagem": "Versão 3.21.9: o Delivery ganhou a coluna \"Pronto\", que se enche sozinha quando a cozinha marca o pedido como pronto. Seus dados continuam.",
+  "mensagem": "Versão 3.22.0: nota fiscal direto na Sefaz, com o passo a passo do seu estado. Quem emite nota precisa enviar o certificado de novo. Seus dados continuam.",
   "revogados": [],
   "url_compra": "https://app.mesapronta.net/comprar?p=restaurante",
   "exe": {
@@ -11,9 +11,9 @@
     "tamanho": 96829952
   },
   "x86": {
-    "versao_atual": "3.21.9",
+    "versao_atual": "3.22.0",
     "download": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/main/download/MesaPronta-32bits.zip",
-    "mensagem": "Versão 3.21.9 (Windows de 32 bits): o Delivery ganhou a coluna \"Pronto\", que se enche sozinha quando a cozinha marca o pedido como pronto. Seus dados continuam.",
+    "mensagem": "Versão 3.22.0 (Windows de 32 bits): nota fiscal direto na Sefaz, com o passo a passo do seu estado. Quem emite nota precisa enviar o certificado de novo. Seus dados continuam.",
     "exe": {
       "versao": "3.21.9",
       "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/3deb2629d80449e391eab76842648fa481b9007d/download/MesaPronta-3.21.9-32bits.exe.gz",
