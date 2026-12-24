@@ -5,20 +5,20 @@
   "revogados": [],
   "url_compra": "https://app.mesapronta.net/comprar?p=restaurante",
   "exe": {
-    "versao": "3.21.9",
-    "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/3deb2629d80449e391eab76842648fa481b9007d/download/MesaPronta-3.21.9.exe.gz",
-    "sha256": "683e5a7113afb91d9c2ac32923901b2dab6b5d6eeafa03d12a1da5a6e4ba2d9b",
-    "tamanho": 96829952
+    "versao": "3.22.0",
+    "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/509063b796da50c135fa168d3166a63bd7b2437f/download/MesaPronta-3.22.0.exe.gz",
+    "sha256": "94252f2b989f8dfe83d4f72ddec711c5127253a9b7873d6c4f73e99ffc63587b",
+    "tamanho": 96856576
   },
   "x86": {
     "versao_atual": "3.22.0",
     "download": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/main/download/MesaPronta-32bits.zip",
     "mensagem": "Versão 3.22.0 (Windows de 32 bits): nota fiscal direto na Sefaz, com o passo a passo do seu estado. Quem emite nota precisa enviar o certificado de novo. Seus dados continuam.",
     "exe": {
-      "versao": "3.21.9",
-      "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/3deb2629d80449e391eab76842648fa481b9007d/download/MesaPronta-3.21.9-32bits.exe.gz",
-      "sha256": "1446e4bcf43cee2f961b58c9a06bbe38ff609a69ad6bd1a22f37fa63bb3f0d55",
-      "tamanho": 79841792
+      "versao": "3.22.0",
+      "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/509063b796da50c135fa168d3166a63bd7b2437f/download/MesaPronta-3.22.0-32bits.exe.gz",
+      "sha256": "13cd100cd45f98b09b58be32ceb205b0938b0fddfbc8e7630af66b4e095a5921",
+      "tamanho": 79868416
     }
   }
 }
