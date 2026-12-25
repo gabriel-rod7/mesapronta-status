@@ -5,9 +5,9 @@
   "revogados": [],
   "url_compra": "https://app.mesapronta.net/comprar?p=restaurante",
   "exe": {
-    "versao": "3.22.0",
-    "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/509063b796da50c135fa168d3166a63bd7b2437f/download/MesaPronta-3.22.0.exe.gz",
-    "sha256": "94252f2b989f8dfe83d4f72ddec711c5127253a9b7873d6c4f73e99ffc63587b",
+    "versao": "3.22.1",
+    "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/0ce63dd1bc30c84cc6a5ab7a0560cad4f704a1fa/download/MesaPronta-3.22.1.exe.gz",
+    "sha256": "8a61ad052f80670b7dd7fa7db36f704ce070cff525125a352103ddfaad4b35fa",
     "tamanho": 96856576
   },
   "x86": {
@@ -15,10 +15,10 @@
     "download": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/main/download/MesaPronta-32bits.zip",
     "mensagem": "Versão 3.22.1 (Windows de 32 bits): o sistema responde mais rápido em todas as telas. Seus dados continuam.",
     "exe": {
-      "versao": "3.22.0",
-      "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/509063b796da50c135fa168d3166a63bd7b2437f/download/MesaPronta-3.22.0-32bits.exe.gz",
-      "sha256": "13cd100cd45f98b09b58be32ceb205b0938b0fddfbc8e7630af66b4e095a5921",
-      "tamanho": 79868416
+      "versao": "3.22.1",
+      "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/0ce63dd1bc30c84cc6a5ab7a0560cad4f704a1fa/download/MesaPronta-3.22.1-32bits.exe.gz",
+      "sha256": "4a5294d18ad1a144a826e1b73f9fe24763b4dc6d79a30df454245b844c655257",
+      "tamanho": 79868928
     }
   }
 }
