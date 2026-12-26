@@ -5,20 +5,20 @@
   "revogados": [],
   "url_compra": "https://app.mesapronta.net/comprar?p=restaurante",
   "exe": {
-    "versao": "3.22.1",
-    "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/0ce63dd1bc30c84cc6a5ab7a0560cad4f704a1fa/download/MesaPronta-3.22.1.exe.gz",
-    "sha256": "8a61ad052f80670b7dd7fa7db36f704ce070cff525125a352103ddfaad4b35fa",
-    "tamanho": 96856576
+    "versao": "3.22.2",
+    "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/8e268e79f6104030682bb0e2c12c9bce813615f7/download/MesaPronta-3.22.2.exe.gz",
+    "sha256": "e1171033c7a30ca029a84504ef2c9460f571b573f29dd4094d4627b1c3bdf775",
+    "tamanho": 96871936
   },
   "x86": {
     "versao_atual": "3.22.2",
     "download": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/main/download/MesaPronta-32bits.zip",
     "mensagem": "Versão 3.22.2 (Windows de 32 bits): ao entrar na conta, o sistema pergunta antes de trocar os dados do computador. Seus dados continuam.",
     "exe": {
-      "versao": "3.22.1",
-      "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/0ce63dd1bc30c84cc6a5ab7a0560cad4f704a1fa/download/MesaPronta-3.22.1-32bits.exe.gz",
-      "sha256": "4a5294d18ad1a144a826e1b73f9fe24763b4dc6d79a30df454245b844c655257",
-      "tamanho": 79868928
+      "versao": "3.22.2",
+      "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/8e268e79f6104030682bb0e2c12c9bce813615f7/download/MesaPronta-3.22.2-32bits.exe.gz",
+      "sha256": "e95031270b0c59e038161fa0341d6b43361ed4b5ee98cbc195c252afe14da1fd",
+      "tamanho": 79884288
     }
   }
 }
