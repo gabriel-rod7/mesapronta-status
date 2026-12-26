@@ -1,7 +1,7 @@
 {
-  "versao_atual": "3.22.1",
+  "versao_atual": "3.22.2",
   "download": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/main/download/MesaPronta.zip",
-  "mensagem": "Versão 3.22.1: o sistema responde mais rápido em todas as telas. Seus dados continuam.",
+  "mensagem": "Versão 3.22.2: ao entrar na conta, o sistema pergunta antes de trocar os dados do computador. Seus dados continuam.",
   "revogados": [],
   "url_compra": "https://app.mesapronta.net/comprar?p=restaurante",
   "exe": {
@@ -11,9 +11,9 @@
     "tamanho": 96856576
   },
   "x86": {
-    "versao_atual": "3.22.1",
+    "versao_atual": "3.22.2",
     "download": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/main/download/MesaPronta-32bits.zip",
-    "mensagem": "Versão 3.22.1 (Windows de 32 bits): o sistema responde mais rápido em todas as telas. Seus dados continuam.",
+    "mensagem": "Versão 3.22.2 (Windows de 32 bits): ao entrar na conta, o sistema pergunta antes de trocar os dados do computador. Seus dados continuam.",
     "exe": {
       "versao": "3.22.1",
       "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/0ce63dd1bc30c84cc6a5ab7a0560cad4f704a1fa/download/MesaPronta-3.22.1-32bits.exe.gz",
