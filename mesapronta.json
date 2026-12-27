@@ -1,7 +1,7 @@
 {
-  "versao_atual": "3.22.2",
+  "versao_atual": "3.22.3",
   "download": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/main/download/MesaPronta.zip",
-  "mensagem": "Versão 3.22.2: ao entrar na conta, o sistema pergunta antes de trocar os dados do computador. Seus dados continuam.",
+  "mensagem": "Versão 3.22.3: venda lançada à mão no fiado entra na aba Fiado, e melhorias no estorno e na troca de mesa. Seus dados continuam.",
   "revogados": [],
   "url_compra": "https://app.mesapronta.net/comprar?p=restaurante",
   "exe": {
@@ -11,9 +11,9 @@
     "tamanho": 96871936
   },
   "x86": {
-    "versao_atual": "3.22.2",
+    "versao_atual": "3.22.3",
     "download": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/main/download/MesaPronta-32bits.zip",
-    "mensagem": "Versão 3.22.2 (Windows de 32 bits): ao entrar na conta, o sistema pergunta antes de trocar os dados do computador. Seus dados continuam.",
+    "mensagem": "Versão 3.22.3 (Windows de 32 bits): venda lançada à mão no fiado entra na aba Fiado, e melhorias no estorno e na troca de mesa. Seus dados continuam.",
     "exe": {
       "versao": "3.22.2",
       "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/8e268e79f6104030682bb0e2c12c9bce813615f7/download/MesaPronta-3.22.2-32bits.exe.gz",
