@@ -5,20 +5,20 @@
   "revogados": [],
   "url_compra": "https://app.mesapronta.net/comprar?p=restaurante",
   "exe": {
-    "versao": "3.22.3",
-    "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/902accd605b871685fb0243d5c9ac6b66a65a255/download/MesaPronta-3.22.3.exe.gz",
-    "sha256": "d33b0067e621149ac76730faa76ac3afe1443e8afb8bd045a128813355a925f9",
-    "tamanho": 96879104
+    "versao": "3.22.4",
+    "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/3438b6142c8b2e2c1c7b8448803f8cfb11ffc081/download/MesaPronta-3.22.4.exe.gz",
+    "sha256": "b383db5d34a35d72beb89820252a089a643a7f2839b3efa9490f5484146b23a2",
+    "tamanho": 96884736
   },
   "x86": {
     "versao_atual": "3.22.4",
     "download": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/main/download/MesaPronta-32bits.zip",
     "mensagem": "Versão 3.22.4 (Windows de 32 bits): tela da cozinha com Forno e Pronto lado a lado, e melhorias no Delivery e no Pix. Seus dados continuam.",
     "exe": {
-      "versao": "3.22.3",
-      "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/902accd605b871685fb0243d5c9ac6b66a65a255/download/MesaPronta-3.22.3-32bits.exe.gz",
-      "sha256": "f7e07316e4e4f7df28090cba3617e348cc846f509600a251eaf67df3a36775d2",
-      "tamanho": 79890944
+      "versao": "3.22.4",
+      "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/3438b6142c8b2e2c1c7b8448803f8cfb11ffc081/download/MesaPronta-3.22.4-32bits.exe.gz",
+      "sha256": "2a55e175999b178a0aadf5e80d1c9e31c778967887800e7fa6bf490429aa99b5",
+      "tamanho": 79896576
     }
   }
 }
