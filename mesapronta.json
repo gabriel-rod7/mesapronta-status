@@ -1,7 +1,7 @@
 {
-  "versao_atual": "3.22.3",
+  "versao_atual": "3.22.4",
   "download": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/main/download/MesaPronta.zip",
-  "mensagem": "Versão 3.22.3: venda lançada à mão no fiado entra na aba Fiado, e melhorias no estorno e na troca de mesa. Seus dados continuam.",
+  "mensagem": "Versão 3.22.4: tela da cozinha com Forno e Pronto lado a lado, e melhorias no Delivery e no Pix. Seus dados continuam.",
   "revogados": [],
   "url_compra": "https://app.mesapronta.net/comprar?p=restaurante",
   "exe": {
@@ -11,9 +11,9 @@
     "tamanho": 96879104
   },
   "x86": {
-    "versao_atual": "3.22.3",
+    "versao_atual": "3.22.4",
     "download": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/main/download/MesaPronta-32bits.zip",
-    "mensagem": "Versão 3.22.3 (Windows de 32 bits): venda lançada à mão no fiado entra na aba Fiado, e melhorias no estorno e na troca de mesa. Seus dados continuam.",
+    "mensagem": "Versão 3.22.4 (Windows de 32 bits): tela da cozinha com Forno e Pronto lado a lado, e melhorias no Delivery e no Pix. Seus dados continuam.",
     "exe": {
       "versao": "3.22.3",
       "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/902accd605b871685fb0243d5c9ac6b66a65a255/download/MesaPronta-3.22.3-32bits.exe.gz",
