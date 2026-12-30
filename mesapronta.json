@@ -1,24 +1,24 @@
 {
-  "versao_atual": "3.22.4",
+  "versao_atual": "3.22.5",
   "download": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/main/download/MesaPronta.zip",
-  "mensagem": "Versão 3.22.4: tela da cozinha com Forno e Pronto lado a lado, e melhorias no Delivery e no Pix. Seus dados continuam.",
+  "mensagem": "Versão 3.22.5: escolha a ordem dos produtos e escreva a descrição dos grupos de opções. Seus dados continuam.",
   "revogados": [],
   "url_compra": "https://app.mesapronta.net/comprar?p=restaurante",
   "exe": {
-    "versao": "3.22.4",
-    "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/3438b6142c8b2e2c1c7b8448803f8cfb11ffc081/download/MesaPronta-3.22.4.exe.gz",
-    "sha256": "b383db5d34a35d72beb89820252a089a643a7f2839b3efa9490f5484146b23a2",
-    "tamanho": 96884736
+    "versao": "3.22.5",
+    "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/6070e1dd52d723acac4d764a283f7a7a34ea15a9/download/MesaPronta-3.22.5.exe.gz",
+    "sha256": "044988b8fbf22212ab5c5969702851cfb10cb5c6f38094aacf8a0a7c6ec0f1ae",
+    "tamanho": 96897024
   },
   "x86": {
-    "versao_atual": "3.22.4",
+    "versao_atual": "3.22.5",
     "download": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/main/download/MesaPronta-32bits.zip",
-    "mensagem": "Versão 3.22.4 (Windows de 32 bits): tela da cozinha com Forno e Pronto lado a lado, e melhorias no Delivery e no Pix. Seus dados continuam.",
+    "mensagem": "Versão 3.22.5 (Windows de 32 bits): escolha a ordem dos produtos e escreva a descrição dos grupos de opções. Seus dados continuam.",
     "exe": {
-      "versao": "3.22.4",
-      "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/3438b6142c8b2e2c1c7b8448803f8cfb11ffc081/download/MesaPronta-3.22.4-32bits.exe.gz",
-      "sha256": "2a55e175999b178a0aadf5e80d1c9e31c778967887800e7fa6bf490429aa99b5",
-      "tamanho": 79896576
+      "versao": "3.22.5",
+      "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/6070e1dd52d723acac4d764a283f7a7a34ea15a9/download/MesaPronta-3.22.5-32bits.exe.gz",
+      "sha256": "4cf09158db82414ca3a3cebc23143324a1e3b26534dba3fc9968c9733b57e60d",
+      "tamanho": 79908864
     }
   }
 }
