@@ -1,6 +1,12 @@
 {
-  "versao_atual": "3.2.0",
-  "download": "",
-  "mensagem": "",
-  "revogados": []
+  "versao_atual": "3.23.0",
+  "download": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/main/download/PetPronto.zip",
+  "mensagem": "Versão 3.23.0: visual novo, mais rápido, e a licença agora é liberada à distância. Baixe e abra por cima: seus pets, agenda e vendas continuam.",
+  "revogados": [],
+  "exe": {
+    "versao": "3.23.0",
+    "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/main/download/PetPronto-3.23.0.exe.gz",
+    "sha256": "10247b6f54c1de6a2724e7a619176f9b63fc9adcf27107ecf10db4d77579294e",
+    "tamanho": 94358016
+  }
 }

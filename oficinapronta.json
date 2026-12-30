@@ -1,6 +1,12 @@
 {
-  "versao_atual": "3.2.0",
-  "download": "",
-  "mensagem": "",
-  "revogados": []
+  "versao_atual": "3.23.0",
+  "download": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/main/download/OficinaPronta.zip",
+  "mensagem": "Versão 3.23.0: visual novo, mais rápido, e a licença agora é liberada à distância. Baixe e abra por cima: suas OS, veículos e vendas continuam.",
+  "revogados": [],
+  "exe": {
+    "versao": "3.23.0",
+    "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/main/download/OficinaPronta-3.23.0.exe.gz",
+    "sha256": "3dcf40220341c53eaee8358c8a20011de42d72fbb0ac9b105f5e48faff7a7ab6",
+    "tamanho": 94412800
+  }
 }

@@ -1,6 +1,12 @@
 {
-  "versao_atual": "3.2.0",
-  "download": "",
-  "mensagem": "",
-  "revogados": []
+  "versao_atual": "3.23.0",
+  "download": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/main/download/BelezaPronta.zip",
+  "mensagem": "Versão 3.23.0: visual novo, mais rápido, e a licença agora é liberada à distância. Baixe e abra por cima: seus clientes, agenda e vendas continuam.",
+  "revogados": [],
+  "exe": {
+    "versao": "3.23.0",
+    "url": "https://raw.githubusercontent.com/gabriel-rod7/mesapronta-status/main/download/BelezaPronta-3.23.0.exe.gz",
+    "sha256": "e01157e37b441f885cb69e8a237015f24a763c247f27fb82e458361fd1c450b8",
+    "tamanho": 94336000
+  }
 }
